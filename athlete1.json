@@ -1,0 +1,312 @@
+{
+  "meta": {
+    "id": "athlete-1-block-1",
+    "programName": "Upper lower, block 1",
+    "athlete": "",
+    "barKg": 20
+  },
+  "groupsInOrder": [
+    "Deadlift",
+    "Squat",
+    "Bench",
+    "Back",
+    "Chest",
+    "Legs",
+    "Delts",
+    "Arms",
+    "Abs"
+  ],
+  "sessions": [
+    {
+      "week": 1,
+      "day": "Mon",
+      "micro": "Groove",
+      "workout": "Upper, main bench\nBack, chest, delts, arms",
+      "cells": {
+        "Bench": "Straight sets 100kg 4x6 RPE 7",
+        "Back": "Bent over row 3x10 2 rir\nPullover 3x12 3 rir",
+        "Chest": "Superset with lateral raise\nCable fly 3x15 3 rir",
+        "Delts": "Lateral raise 3x15 3 rir",
+        "Arms": "Superset with skullcrusher\nEZ bar curl 3x10 2 rir\nSkullcrusher 3x12 3 rir"
+      }
+    },
+    {
+      "week": 1,
+      "day": "Tue",
+      "micro": "Groove",
+      "workout": "Lower, main squat\nLegs, abs",
+      "cells": {
+        "Squat": "Straight sets 100kg 4x5 RPE 7",
+        "Legs": "Romanian deadlift 3x12 4 rir\nSuperset with leg extension\nLeg curl 2x12 2 rir\nLeg extension 2x12 2 rir",
+        "Abs": "Curl ups 3x12 3 rir"
+      }
+    },
+    {
+      "week": 1,
+      "day": "Thu",
+      "micro": "Groove",
+      "workout": "Upper, bench doubles\nBack, chest, delts, arms",
+      "cells": {
+        "Bench": "Doubles 102.5kg 5x2 RPE 5",
+        "Back": "Lat pulldown 3x12 3 rir",
+        "Delts": "Superset with rear delt fly\nLateral raise 3x15 3 rir\nRear delt fly 3x15 3 rir",
+        "Arms": "Superset with overhead extension\nIncline DB curl 3x12 3 rir\nOverhead extension 3x15 3 rir"
+      }
+    },
+    {
+      "week": 1,
+      "day": "Sat",
+      "micro": "Groove",
+      "workout": "Lower, deadlift\nLight squat, light incline, legs",
+      "cells": {
+        "Deadlift": "full stop on the floor every rep\nStraight sets 80kg 4x5 RPE 6",
+        "Squat": "three seconds down\nTempo 82.5kg 3x5 RPE 5",
+        "Bench": "Incline 70kg 3x8 RPE 5",
+        "Legs": "Leg press 3x15 4 rir"
+      }
+    },
+    {
+      "week": 2,
+      "day": "Mon",
+      "micro": "Volume",
+      "workout": "Upper, main bench\nBack, chest, delts, arms",
+      "cells": {
+        "Bench": "Straight sets 102.5kg 5x6 RPE 7",
+        "Back": "Bent over row 4x10 3 rir\nPullover 3x15 3 rir",
+        "Chest": "Superset with lateral raise\nChest press 3x10 2 rir",
+        "Delts": "Lateral raise 3x10 2 rir",
+        "Arms": "Superset with skullcrusher\nEZ bar curl 3x8 2 rir\nSkullcrusher 3x10 2 rir"
+      }
+    },
+    {
+      "week": 2,
+      "day": "Tue",
+      "micro": "Volume",
+      "workout": "Lower, main squat\nLegs, abs",
+      "cells": {
+        "Squat": "Straight sets 102.5kg 5x5 RPE 7",
+        "Legs": "reps per leg\nBulgarian split squat 3x12 4 rir\nSuperset with hip adduction\nHip abduction 2x12 2 rir\nHip adduction 2x12 2 rir",
+        "Abs": "Curl ups 3x12 3 rir"
+      }
+    },
+    {
+      "week": 2,
+      "day": "Thu",
+      "micro": "Volume",
+      "workout": "Upper, bench doubles\nBack, chest, delts, arms",
+      "cells": {
+        "Bench": "Doubles 105kg 5x2 RPE 5",
+        "Back": "Pull ups 4x8 3 rir",
+        "Chest": "DB press 2x10 1 rir",
+        "Delts": "Superset with rear delt fly\nLateral raise 3x15 3 rir\nRear delt fly 3x15 3 rir",
+        "Arms": "Superset with rope pushdown\nDB hammer curl 3x12 3 rir\nRope pushdown 3x15 3 rir"
+      }
+    },
+    {
+      "week": 2,
+      "day": "Sat",
+      "micro": "Volume",
+      "workout": "Lower, deadlift\nLight squat, light incline, legs",
+      "cells": {
+        "Deadlift": "full stop on the floor every rep\nStraight sets 90kg 5x5 RPE 6",
+        "Squat": "three seconds down\nTempo 85kg 3x5 RPE 5",
+        "Bench": "Incline 72.5kg 3x8 RPE 5",
+        "Legs": "Superset with leg extension\nLeg curl 2x8 1 rir\nLeg extension 2x8 1 rir"
+      }
+    },
+    {
+      "week": 3,
+      "day": "Mon",
+      "micro": "Most volume",
+      "workout": "Upper, main bench\nBack, chest, delts, arms",
+      "cells": {
+        "Bench": "Straight sets 107.5kg 5x5 RPE 8",
+        "Back": "Bent over row 4x10 3 rir\nPullover 3x12 3 rir",
+        "Chest": "Superset with lateral raise\nCable fly 3x12 3 rir",
+        "Delts": "Lateral raise 3x15 3 rir",
+        "Arms": "Superset with skullcrusher\nEZ bar curl 3x8 2 rir\nSkullcrusher 3x10 2 rir"
+      }
+    },
+    {
+      "week": 3,
+      "day": "Tue",
+      "micro": "Most volume",
+      "workout": "Lower, main squat\nLegs, abs",
+      "cells": {
+        "Squat": "Straight sets 107.5kg 5x5 RPE 8",
+        "Legs": "Romanian deadlift 3x12 4 rir\nSuperset with leg extension\nLeg curl 3x12 3 rir\nLeg extension 3x12 3 rir",
+        "Abs": "Curl ups 3x12 3 rir"
+      }
+    },
+    {
+      "week": 3,
+      "day": "Thu",
+      "micro": "Most volume",
+      "workout": "Upper, bench doubles\nBack, chest, delts, arms",
+      "cells": {
+        "Bench": "Doubles 107.5kg 6x2 RPE 5",
+        "Back": "Lat pulldown 4x12 4 rir",
+        "Chest": "Chest press 2x10 1 rir",
+        "Delts": "Superset with rear delt fly\nLateral raise 3x12 3 rir\nRear delt fly 3x12 3 rir",
+        "Arms": "Superset with DB skullcrusher\nReverse curl 3x15 3 rir\nDB skullcrusher 3x12 3 rir"
+      }
+    },
+    {
+      "week": 3,
+      "day": "Sat",
+      "micro": "Most volume",
+      "workout": "Lower, deadlift\nLight squat, light incline, legs",
+      "cells": {
+        "Deadlift": "full stop on the floor every rep\nStraight sets 100kg 5x5 RPE 6",
+        "Squat": "three seconds down\nTempo 87.5kg 3x5 RPE 5",
+        "Bench": "Incline 72.5kg 4x8 RPE 5",
+        "Legs": "Leg press 3x15 4 rir"
+      }
+    },
+    {
+      "week": 4,
+      "day": "Mon",
+      "micro": "Heavier",
+      "workout": "Upper, main bench\nBack, chest, delts, arms",
+      "cells": {
+        "Bench": "Straight sets 110kg 4x5 RPE 8",
+        "Back": "Bent over row 3x8 2 rir\nPullover 4x12 4 rir",
+        "Chest": "Superset with lateral raise\nDB press 2x8 1 rir",
+        "Delts": "Lateral raise 2x10 1 rir",
+        "Arms": "Superset with skullcrusher\nEZ bar curl 2x8 1 rir\nSkullcrusher 2x8 1 rir"
+      }
+    },
+    {
+      "week": 4,
+      "day": "Tue",
+      "micro": "Heavier",
+      "workout": "Lower, main squat\nLegs, abs",
+      "cells": {
+        "Squat": "Straight sets 112.5kg 4x4 RPE 8",
+        "Legs": "reps per leg\nBulgarian split squat 3x10 3 rir\nSuperset with hip adduction\nHip abduction 2x10 1 rir\nHip adduction 2x10 1 rir",
+        "Abs": "Curl ups 3x12 3 rir"
+      }
+    },
+    {
+      "week": 4,
+      "day": "Thu",
+      "micro": "Heavier",
+      "workout": "Upper, bench doubles\nBack, chest, delts, arms",
+      "cells": {
+        "Bench": "Doubles 112.5kg 5x2 RPE 5",
+        "Back": "Pull ups 4x8 3 rir",
+        "Chest": "Chest press 2x8 1 rir",
+        "Delts": "Superset with rear delt fly\nLateral raise 4x15 4 rir\nRear delt fly 4x15 4 rir",
+        "Arms": "Superset with overhead extension\nIncline DB curl 4x12 4 rir\nOverhead extension 4x12 4 rir"
+      }
+    },
+    {
+      "week": 4,
+      "day": "Sat",
+      "micro": "Heavier",
+      "workout": "Lower, deadlift\nLight squat, light incline, legs",
+      "cells": {
+        "Deadlift": "full stop on the floor every rep\nStraight sets 110kg 5x4 RPE 6",
+        "Squat": "dead stop on the pins\nPin pause 95kg 3x3 RPE 5",
+        "Bench": "Incline 77.5kg 4x6 RPE 5",
+        "Legs": "Superset with leg extension\nLeg curl 2x8 1 rir\nLeg extension 2x8 1 rir"
+      }
+    },
+    {
+      "week": 5,
+      "day": "Mon",
+      "micro": "Heaviest",
+      "workout": "Upper, main bench\nBack, chest, delts, arms",
+      "cells": {
+        "Bench": "Straight sets 115kg 4x4 RPE 8",
+        "Back": "Bent over row 2x8 1 rir\nPullover 4x12 4 rir",
+        "Chest": "Superset with lateral raise\nChest press 2x8 1 rir",
+        "Delts": "Lateral raise 2x10 1 rir",
+        "Arms": "Superset with skullcrusher\nEZ bar curl 2x6 1 rir\nSkullcrusher 2x8 1 rir"
+      }
+    },
+    {
+      "week": 5,
+      "day": "Tue",
+      "micro": "Heaviest",
+      "workout": "Lower, main squat\nLegs, abs",
+      "cells": {
+        "Squat": "Straight sets 117.5kg 4x3 RPE 8",
+        "Legs": "Romanian deadlift 2x12 3 rir\nSuperset with leg extension\nLeg curl 2x8 1 rir\nLeg extension 2x8 1 rir",
+        "Abs": "Curl ups 3x12 3 rir"
+      }
+    },
+    {
+      "week": 5,
+      "day": "Thu",
+      "micro": "Heaviest",
+      "workout": "Upper, bench doubles\nBack, chest, delts, arms",
+      "cells": {
+        "Bench": "Doubles 112.5kg 4x2 RPE 5",
+        "Back": "Lat pulldown 3x8 2 rir",
+        "Chest": "DB press 2x8 1 rir",
+        "Delts": "Superset with rear delt fly\nLateral raise 4x15 4 rir\nRear delt fly 4x15 4 rir",
+        "Arms": "Superset with rope pushdown\nDB hammer curl 4x12 4 rir\nRope pushdown 4x15 4 rir"
+      }
+    },
+    {
+      "week": 5,
+      "day": "Sat",
+      "micro": "Heaviest",
+      "workout": "Lower, deadlift\nLight squat, light incline, legs",
+      "cells": {
+        "Deadlift": "full stop on the floor every rep\nStraight sets 120kg 4x3 RPE 6",
+        "Squat": "dead stop on the pins\nPin pause 100kg 3x3 RPE 5",
+        "Bench": "Incline 80kg 3x6 RPE 5",
+        "Legs": "Leg press 2x15 3 rir\nreps per leg\nBulgarian split squat 2x12 3 rir"
+      }
+    },
+    {
+      "week": 6,
+      "day": "Mon",
+      "micro": "Test",
+      "workout": "Upper, bench test\nBack, chest, delts, arms",
+      "cells": {
+        "Bench": "no grinding\nTest 127.5kg 1x3 RPE 9",
+        "Back": "Bent over row 2x10 3 rir\nPullover 2x12 3 rir",
+        "Chest": "Superset with lateral raise\nCable fly 2x12 3 rir",
+        "Delts": "Lateral raise 2x15 3 rir",
+        "Arms": "Superset with skullcrusher\nEZ bar curl 2x10 3 rir\nSkullcrusher 2x12 3 rir"
+      }
+    },
+    {
+      "week": 6,
+      "day": "Tue",
+      "micro": "Test",
+      "workout": "Lower, squat test\nLegs, abs",
+      "cells": {
+        "Squat": "no grinding\nTest 127.5kg 1x3 RPE 9",
+        "Legs": "Superset with hip adduction\nHip abduction 2x12 3 rir\nHip adduction 2x12 3 rir",
+        "Abs": "Curl ups 2x12 3 rir"
+      }
+    },
+    {
+      "week": 6,
+      "day": "Thu",
+      "micro": "Test",
+      "workout": "Upper, bench doubles\nBack, chest, delts, arms",
+      "cells": {
+        "Bench": "Doubles 100kg 3x2 RPE 5",
+        "Back": "Lat pulldown 2x12 3 rir",
+        "Delts": "Superset with rear delt fly\nLateral raise 2x15 3 rir\nRear delt fly 2x15 3 rir",
+        "Arms": "Superset with rope pushdown\nReverse curl 2x15 3 rir\nRope pushdown 2x15 3 rir"
+      }
+    },
+    {
+      "week": 6,
+      "day": "Sat",
+      "micro": "Test",
+      "workout": "Lower, deadlift test\nLight incline, legs",
+      "cells": {
+        "Deadlift": "no grinding\nTest 130kg 1x3 RPE 9",
+        "Bench": "Incline 67.5kg 2x8 RPE 5",
+        "Legs": "Superset with leg extension\nLeg curl 2x12 3 rir\nLeg extension 2x12 3 rir"
+      }
+    }
+  ]
+}
