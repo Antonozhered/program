@@ -1,0 +1,149 @@
+{
+  "meta": {
+    "id": "athlete-3-block-1",
+    "programName": "Bench block 1",
+    "athlete": "",
+    "barKg": 20
+  },
+  "groupsInOrder": [
+    "Bench",
+    "Back",
+    "Chest",
+    "Delts",
+    "Arms"
+  ],
+  "sessions": [
+    {
+      "week": 1,
+      "day": "Day 1",
+      "micro": "Groove",
+      "workout": "Main bench\nBack, delts, triceps",
+      "cells": {
+        "Bench": "Straight sets 85kg 4x6 RPE 7",
+        "Back": "Chest supported row 3x10 2 rir",
+        "Delts": "Superset with rope pushdown\nLateral raise 3x15 3 rir",
+        "Arms": "Rope pushdown 3x15 3 rir"
+      }
+    },
+    {
+      "week": 1,
+      "day": "Day 2",
+      "micro": "Groove",
+      "workout": "Paused bench\nBack, chest, biceps",
+      "cells": {
+        "Bench": "two seconds on the chest\nPaused 77.5kg 4x5 RPE 5",
+        "Back": "Lat pulldown 3x12 3 rir",
+        "Chest": "Incline DB press 3x10 2 rir",
+        "Arms": "DB hammer curl 3x12 3 rir"
+      }
+    },
+    {
+      "week": 1,
+      "day": "Extra",
+      "micro": "Groove",
+      "workout": "Optional day\nLarsen press, chest, delts, arms",
+      "cells": {
+        "Bench": "legs straight, feet off the floor\nLarsen press 70kg 3x8 RPE 5",
+        "Chest": "Superset with rear delt fly\nCable fly 3x15 3 rir",
+        "Delts": "Rear delt fly 3x15 3 rir",
+        "Arms": "Superset with overhead extension\nEZ bar curl 3x10 2 rir\nOverhead extension 3x15 3 rir"
+      }
+    },
+    {
+      "week": 2,
+      "day": "Day 1",
+      "micro": "Volume",
+      "workout": "Main bench\nBack, delts, triceps",
+      "cells": {
+        "Bench": "Straight sets 90kg 5x5 RPE 7",
+        "Back": "Chest supported row 4x10 3 rir",
+        "Delts": "Superset with DB skullcrusher\nLateral raise 3x12 3 rir",
+        "Arms": "DB skullcrusher 3x12 3 rir"
+      }
+    },
+    {
+      "week": 2,
+      "day": "Day 2",
+      "micro": "Volume",
+      "workout": "Paused bench\nBack, chest, biceps",
+      "cells": {
+        "Bench": "two seconds on the chest\nPaused 80kg 4x5 RPE 5",
+        "Back": "Pull ups 3x6 2 rir",
+        "Chest": "Chest press 3x12 3 rir",
+        "Arms": "Reverse curl 3x15 3 rir"
+      }
+    },
+    {
+      "week": 2,
+      "day": "Extra",
+      "micro": "Volume",
+      "workout": "Optional day\nLarsen press, chest, delts, arms",
+      "cells": {
+        "Bench": "legs straight, feet off the floor\nLarsen press 72.5kg 3x8 RPE 5",
+        "Chest": "Superset with rear delt fly\nCable fly 3x12 3 rir",
+        "Delts": "Rear delt fly 3x12 3 rir",
+        "Arms": "Superset with overhead extension\nEZ bar curl 3x8 2 rir\nOverhead extension 3x12 3 rir"
+      }
+    },
+    {
+      "week": 3,
+      "day": "Day 1",
+      "micro": "Heavier",
+      "workout": "Main bench\nBack, delts, triceps",
+      "cells": {
+        "Bench": "Straight sets 95kg 4x5 RPE 8",
+        "Back": "Chest supported row 3x8 2 rir",
+        "Delts": "Superset with rope pushdown\nLateral raise 2x10 1 rir",
+        "Arms": "Rope pushdown 2x10 1 rir"
+      }
+    },
+    {
+      "week": 3,
+      "day": "Day 2",
+      "micro": "Heavier",
+      "workout": "Paused bench\nBack, chest, biceps",
+      "cells": {
+        "Bench": "two seconds on the chest\nPaused 85kg 5x4 RPE 5",
+        "Back": "Lat pulldown 3x8 2 rir",
+        "Chest": "DB press 2x8 1 rir",
+        "Arms": "DB hammer curl 2x8 1 rir"
+      }
+    },
+    {
+      "week": 3,
+      "day": "Extra",
+      "micro": "Heavier",
+      "workout": "Optional day\nLarsen press, chest, delts, arms",
+      "cells": {
+        "Bench": "legs straight, feet off the floor\nLarsen press 72.5kg 3x8 RPE 5",
+        "Chest": "Superset with rear delt fly\nCable fly 4x15 4 rir",
+        "Delts": "Rear delt fly 4x15 4 rir",
+        "Arms": "Superset with overhead extension\nEZ bar curl 4x12 4 rir\nOverhead extension 4x12 4 rir"
+      }
+    },
+    {
+      "week": 4,
+      "day": "Day 1",
+      "micro": "Test",
+      "workout": "Paused bench\nBack, chest, biceps",
+      "cells": {
+        "Bench": "two seconds on the chest\nPaused 77.5kg 3x3 RPE 5",
+        "Back": "Lat pulldown 2x12 3 rir",
+        "Chest": "Incline DB press 2x12 3 rir",
+        "Arms": "DB hammer curl 2x12 3 rir"
+      }
+    },
+    {
+      "week": 4,
+      "day": "Day 2",
+      "micro": "Test",
+      "workout": "Bench test\nBack, delts, triceps",
+      "cells": {
+        "Bench": "no grinding\nTest 105kg 1x4 RPE 9",
+        "Back": "Chest supported row 2x10 3 rir",
+        "Delts": "Superset with rope pushdown\nLateral raise 2x15 3 rir",
+        "Arms": "Rope pushdown 2x15 3 rir"
+      }
+    }
+  ]
+}
